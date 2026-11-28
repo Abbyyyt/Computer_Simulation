@@ -1,11 +1,11 @@
 # Computer Simulation Projects
 
-Three MATLAB projects from a computer simulation course. Each folder contains its final report and related source code.
+Three MATLAB projects that use numerical simulation to study planetary motion, epidemic dynamics, and guitar sound synthesis.
 
-| Project | Topic | Main script |
+| Project | What it models | Main idea |
 | --- | --- | --- |
-| [Project 1](project-1-solar-system/) | N-body solar system and Kepler's laws | `solar_system_final.m` |
-| [Project 2](project-2-wuhan-seir/) | Three-phase SEIR model of Wuhan's first COVID-19 wave | `fit_three_phase_seir_covid_wuhan.m` |
-| [Project 3](project-3-guitar/) | Physics-based guitar simulator | `guitar.m` |
+| [Solar system](project-1-solar-system/) | Sun and five planets | Integrate Newtonian N-body gravity and check Kepler's laws |
+| [Wuhan SEIR](project-2-wuhan-seir/) | First COVID-19 wave in Wuhan | Fit phase-dependent transmission rates to adjusted case data |
+| [Guitar simulator](project-3-guitar/) | Plucked, fretted strings | Solve a damped string model to perform a musical passage |
 
-To run a project, open its folder in MATLAB and execute the main script. The reports are the final versions from the Peskin folder. Course homework and unrelated references are excluded.
+Each folder contains the final report, relevant MATLAB code, and a short project description.
