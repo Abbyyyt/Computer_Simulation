@@ -1,5 +1,5 @@
 # Project 2: Wuhan SEIR Model
 
-A three-phase SEIR simulation of Wuhan's first COVID-19 wave, with a three-phase SIR comparison. The final report is [`report.pdf`](report.pdf).
+The final [report](report.pdf) fits a three-phase SEIR model to Wuhan's first COVID-19 wave and compares it with SIR. Run `fit_three_phase_seir_covid_wuhan.m` in MATLAB from this folder; it reads `wuhan_first_wave_template.csv`.
 
-Open this folder in MATLAB and run `fit_three_phase_seir_covid_wuhan.m`. It reads `wuhan_first_wave_template.csv`. The other scripts explore sensitivity and model extensions.
+Run `fit_three_phase_seir_teacher_extensions1.m` for the sensitivity and infectious-exposed analyses in Sections 9.1–9.2 of the report.
